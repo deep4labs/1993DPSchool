@@ -1,0 +1,54 @@
+name: Admission handoff checks
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Verify inquiry wording, inline syntax and simulated handoff
+        run: |
+          node --input-type=commonjs <<'NODE'
+          const assert = require('node:assert/strict');
+          const html = require('node:fs').readFileSync('index.html', 'utf8');
+          assert.match(html, /Prepare Inquiry/);
+          assert.match(html, /This prepares a WhatsApp message/);
+          assert.doesNotMatch(html, /href="https:\/\/docs\.google\.com\/forms\/"/);
+          for (const match of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)) {
+            new Function(match[1]); // syntax only, no scripts or network executed
+          }
+          const start = html.indexOf("      const admissionForm = document.getElementById");
+          const end = html.lastIndexOf("    });");
+          assert.ok(start >= 0 && end > start);
+          const handler = html.slice(start, end);
+          const fields = {};
+          let submit;
+          const getElementById = id => fields[id] ??= {
+            value: '', textContent: '', href: '',
+            classList: { hidden: true, add(){ this.hidden = true; }, remove(){ this.hidden = false; } },
+            scrollIntoView(){},
+            addEventListener(event, fn){ if (event === 'submit') submit = fn; },
+            reset(){ this.resetCalled = true; }
+          };
+          new Function('document', handler)({ getElementById });
+          const mockEvent = { preventDefault(){} };
+          submit(mockEvent);
+          assert.equal(fields.formError.classList.hidden, false);
+          assert.match(fields.formError.textContent, /Parent/);
+          getElementById('parentName').value = 'Synthetic Test Parent';
+          getElementById('parentPhone').value = '0000000000';
+          getElementById('childClass').value = 'Class 3';
+          getElementById('inquiryMessage').value = 'Fictional test only';
+          submit(mockEvent);
+          assert.equal(fields.formSuccess.classList.hidden, false);
+          assert.match(fields.whatsappForwardBtn.href, /^https:\/\/wa\.me\//);
+          assert.match(decodeURIComponent(fields.whatsappForwardBtn.href), /Synthetic Test Parent/);
+          assert.equal(fields.admissionForm.resetCalled, true);
+          console.log('PASS: honest inquiry wording, inline syntax, required-field validation and simulated WhatsApp handoff; no message sent.');
+          NODE
