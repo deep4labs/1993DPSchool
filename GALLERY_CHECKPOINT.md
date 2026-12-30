@@ -1,0 +1,5 @@
+DPS site continuation — 30 Dec 2026.
+- Actual Google Stitch project: https://stitch.google.com/projects/6201162201062000332 — 8 rendered desktop/mobile screens and design system verified via owner browser. Zip export click completed the modal but download was not captured; integration applied the observed design system and layouts, rather than claiming verbatim export. Original verified Rajendra Nagar address and class 5 maximum preserved (mockup had wrong examples).
+- 29 distinct gallery photos, 8 group filters, 13 unique supplied image files; all 29 source asset URLs HTTP 200 before this style commit. Seven near-duplicates skipped; originals retained. No videos provided.
+- Agyan360 actual logo and direct contact.html#enquiry link; public ebook reader link. No enquiries sent.
+- Vercel owner signed in as agyan360 Hobby. Official terms restrict Hobby to non-commercial/personal; this public site includes school admissions and agency business referral, so no paid upgrade or Vercel publication without resolving plan eligibility. Preserve main. Browser QA triggered on this branch. Pending exact CI and deployment.
