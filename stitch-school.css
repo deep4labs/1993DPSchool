@@ -127,3 +127,10 @@ header .school-brand-hi,header .school-brand-en{white-space:normal;overflow:visi
 @media(max-width:639px){#developer-credit.site-credit-strip{gap:4px 9px;padding:8px 0 0;font-size:10.5px}}
 
 #gallery img[src='./gallery/school-activity-still.jpg']{object-fit:contain;background:#f5f3ee}
+
+/* Keep the remaining original tribute portrait balanced without duplicating assets */
+#gallery [data-event='festival'] .festival-single-portrait{grid-column:span 2}
+#gallery [data-event='festival'] .festival-single-portrait>div:first-child{height:clamp(230px,28vw,330px)}
+#gallery [data-event='festival'] .festival-single-portrait img{object-fit:contain}
+@media(max-width:639px){#gallery [data-event='festival'] .festival-single-portrait{grid-column:1/-1}#gallery [data-event='festival'] .festival-single-portrait>div:first-child{height:230px}}
+#home .school-concept figcaption strong{color:#0b2147;font-size:.82rem}#home .school-concept figcaption small{display:block;font-size:.67rem;color:#626770;margin-top:3px}
