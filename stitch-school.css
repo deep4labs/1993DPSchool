@@ -36,3 +36,9 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible{outline:3px s
 @media(max-width:639px){#gallery .gallery-event{padding:14px}#gallery .gallery-event .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#gallery .gallery-item>div:first-child{height:125px}#gallery .gallery-item>div:last-child{padding:10px}#gallery .gallery-item h4{font-size:.83rem}#gallery .gallery-item p{font-size:.67rem}#home h1{font-size:2rem!important}#home .school-hero-photo img{max-height:235px}#home .school-hero-photo{margin-bottom:18px}}
 @media(max-width:340px){#gallery .gallery-event .grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Review: focus classroom faces; keep full portrait of proctor and manager. */
+#gallery .gallery-item img[src="./DPS1.jpg"]{object-fit:cover;object-position:55% 30%;transform:scale(1.04);transform-origin:55% 35%}
+#gallery .gallery-item:has(img[src="./DPS Proctor.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./DPS Manager.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/jail-visit-gate.webp"])>div:first-child{height:auto;aspect-ratio:9/16;width:min(100%,210px);margin-inline:auto;background:#f5f3ee}
+#gallery .gallery-item img[src="./DPS Proctor.jpg"],#gallery .gallery-item img[src="./DPS Manager.jpg"],#gallery .gallery-item img[src="./gallery/jail-visit-gate.webp"]{object-fit:contain;object-position:center;display:block}
+@media(max-width:639px){#gallery .gallery-item:has(img[src="./DPS Proctor.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./DPS Manager.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/jail-visit-gate.webp"])>div:first-child{width:100%;max-width:150px}}
