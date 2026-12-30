@@ -107,7 +107,7 @@
   <!-- ==================== STICKY HEADER & NAVBAR ==================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
     <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
-      <a href="#home" class="flex items-center gap-3 group min-w-0">
+      <a href="#home" class="school-brand flex items-center gap-3 group min-w-0">
         <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 p-1 shadow-md group-hover:scale-105 transition">
           <div class="w-full h-full rounded-full bg-schoolBlue-900 flex items-center justify-center border border-amber-200 overflow-hidden">
             <img src="./Logo.JPG" alt="D.P. Memorial School Logo"
@@ -121,10 +121,10 @@
           </div>
         </div>
         <div class="min-w-0">
-          <div class="text-base sm:text-lg lg:text-xl font-extrabold text-schoolBlue-900 leading-tight truncate">
+          <div class="school-brand-hi text-base sm:text-lg lg:text-xl font-extrabold text-schoolBlue-900 leading-tight">
             डी.पी. मेमोरियल पब्लिक स्कूल
           </div>
-          <div class="text-xs sm:text-sm font-bold text-schoolGold-700 font-english leading-tight truncate">
+          <div class="school-brand-en text-xs sm:text-sm font-bold text-schoolGold-700 font-english leading-tight">
             D.P. Memorial Public School
           </div>
         </div>
@@ -165,7 +165,7 @@
       <!-- Mobile Hamburger Button -->
       <button id="mobileMenuBtn" type="button" aria-label="मेनू खोलें / Open Menu" aria-expanded="false"
         class="lg:hidden inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-schoolBlue-50 text-schoolBlue-900 border border-schoolBlue-100 font-bold text-sm active:scale-95 transition">
-        <span>मेनू / Menu</span>
+        <span class="sr-only">मेनू / Menu</span>
         <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
@@ -220,12 +220,12 @@
 
         <!-- Left Hero Text Column -->
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-schoolGold-500/20 border border-schoolGold-400/60 text-amber-200 shadow-sm">
-            <span class="w-2.5 h-2.5 rounded-full bg-schoolGold-400 animate-ping"></span>
+          <a id="admissions-open" href="#admissions" class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-emerald-700 text-white font-bold">
+            <span class="w-2.5 h-2.5 rounded-full bg-white" aria-hidden="true"></span>
             <span class="text-sm sm:text-base font-bold tracking-wide">
               प्रवेश प्रारंभ • <span class="font-english">Admissions Open</span>
             </span>
-          </div>
+          </a>
 
           <div class="space-y-2">
             <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight text-white">
@@ -235,17 +235,7 @@
               D.P. Memorial Public School
             </p>
             <p class="text-sm sm:text-base text-blue-200 font-medium">
-              देवकली प्रसाद मेमोरियल पब्लिक स्कूल • <span class="font-english">Devkali Prasad Memorial Public School</span>
-            </p>
-          </div>
-
-          <!-- Tagline -->
-          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5 space-y-1.5">
-            <p class="text-lg sm:text-xl font-bold text-amber-200">
-              संस्कार, अनुशासन और गुणवत्तापूर्ण प्राथमिक शिक्षा की मजबूत नींव
-            </p>
-            <p class="text-sm sm:text-base text-blue-100 font-english">
-              Building a strong foundation of values, discipline, and caring primary education since 1993.
+              राजेन्द्र नगर, गोंडा • <span class="font-english">Rajendra Nagar, Gonda</span>
             </p>
           </div>
 
@@ -268,8 +258,8 @@
 
         <!-- Right Quick Facts Summary Card -->
         <div class="lg:col-span-5">
-          <figure class="school-hero-photo"><img src="./DPS.jpg" alt="विद्यालय परिसर में विद्यार्थी एवं कार्यक्रम / Students at D.P. Memorial School event" width="1000" height="600" fetchpriority="high"><figcaption>विद्यालय की एक वास्तविक झलक • D.P. Memorial Public School</figcaption></figure>
-          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-2xl border-2 border-schoolGold-400 space-y-4">
+          <figure class="school-hero-photo school-concept"><div class="concept-image-wrap"><img src="./school-building-concept.webp" alt="D.P. Memorial Public School के नाम के साथ AI द्वारा बनाया गया प्रतीकात्मक स्कूल भवन, वास्तविक भवन की फोटो नहीं" width="1440" height="960" fetchpriority="high"><span class="concept-badge">प्रतीकात्मक चित्र • AI-generated concept</span></div><figcaption>यह वास्तविक स्कूल भवन की फोटो नहीं है। / Concept illustration, not the actual school building.</figcaption></figure>
+          <div id="school-overview-card" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-2xl border-2 border-schoolGold-400 space-y-4">
             <div class="border-b border-slate-100 pb-3">
               <h2 class="text-lg sm:text-xl font-extrabold text-schoolBlue-900">विद्यालय विवरण</h2>
               <p class="text-xs sm:text-sm font-bold text-schoolGold-700 font-english">School Overview</p>
@@ -343,22 +333,22 @@
           <div class="p-3.5 rounded-2xl bg-white border border-slate-200 text-center">
             <div class="text-xl mb-1">🙏</div>
             <div class="text-sm font-extrabold text-schoolBlue-900">संस्कार</div>
-            <div class="text-xs text-slate-600 font-english">Sanskar</div>
+            <div class="text-xs text-slate-600 font-english">Sanskar</div><p class="value-detail">सम्मान और सद्व्यवहार</p>
           </div>
           <div class="p-3.5 rounded-2xl bg-white border border-slate-200 text-center">
             <div class="text-xl mb-1">⏳</div>
             <div class="text-sm font-extrabold text-schoolBlue-900">अनुशासन</div>
-            <div class="text-xs text-slate-600 font-english">Discipline</div>
+            <div class="text-xs text-slate-600 font-english">Discipline</div><p class="value-detail">समय और अच्छी आदतें</p>
           </div>
           <div class="p-3.5 rounded-2xl bg-white border border-slate-200 text-center">
             <div class="text-xl mb-1">💛</div>
             <div class="text-sm font-extrabold text-schoolBlue-900">व्यक्तिगत देखभाल</div>
-            <div class="text-xs text-slate-600 font-english">Personal Care</div>
+            <div class="text-xs text-slate-600 font-english">Personal Care</div><p class="value-detail">हर बच्चे की सीख पर ध्यान</p>
           </div>
           <div class="p-3.5 rounded-2xl bg-white border border-slate-200 text-center">
             <div class="text-xl mb-1">🤝</div>
             <div class="text-sm font-extrabold text-schoolBlue-900">अभिभावक साझेदारी</div>
-            <div class="text-xs text-slate-600 font-english">Parent Partnership</div>
+            <div class="text-xs text-slate-600 font-english">Parent Partnership</div><p class="value-detail">घर और स्कूल का सहयोग</p>
           </div>
         </div>
       </div>
@@ -387,7 +377,7 @@
           <h3 class="text-xl font-extrabold text-schoolBlue-900">कक्षा 5 तक यू.पी. बोर्ड पाठ्यक्रम</h3>
           <p class="text-sm font-bold text-schoolGold-700 font-english mt-0.5 mb-3">U.P. Board Curriculum up to Class 5</p>
           <p class="text-sm sm:text-base text-slate-700">हिन्दी, अंग्रेजी, गणित और सामान्य ज्ञान की मजबूत बुनियाद के साथ प्राथमिक शिक्षा।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Primary curriculum up to Class 5 building strong basics in Hindi, English, Maths, and EVS.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Primary curriculum up to Class 5 building strong basics in Hindi, English, Maths, and EVS.</p><p class="school-card-detail">पठन, लेखन, संख्याज्ञान और आसपास की दुनिया को समझना।</p><div class="school-card-tags"><span>Reading</span><span>Writing</span><span>Number skills</span></div>
         </div>
 
         <div class="edu-card bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
@@ -395,7 +385,7 @@
           <h3 class="text-xl font-extrabold text-schoolBlue-900">छोटे बैच में व्यक्तिगत ध्यान</h3>
           <p class="text-sm font-bold text-schoolGold-700 font-english mt-0.5 mb-3">Personal Attention in Small Batches</p>
           <p class="text-sm sm:text-base text-slate-700">हर बच्चे की पढ़ाई, लिखावट और प्रगति पर व्यक्तिगत रूप से ध्यान दिया जाता है।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Small batches ensure individual guidance for every learner's daily progress.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Small batches ensure individual guidance for every learner's daily progress.</p><p class="school-card-detail">बच्चों को प्रश्न पूछने, अभ्यास करने और अपनी गति से समझने का अवसर।</p><div class="school-card-tags"><span>Guidance</span><span>Practice</span><span>Progress</span></div>
         </div>
 
         <div class="edu-card bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
@@ -403,7 +393,7 @@
           <h3 class="text-xl font-extrabold text-schoolBlue-900">नैतिक मूल्य और संस्कार</h3>
           <p class="text-sm font-bold text-schoolGold-700 font-english mt-0.5 mb-3">Moral Values and Sanskar</p>
           <p class="text-sm sm:text-base text-slate-700">बड़ों का सम्मान, विनम्रता, स्वच्छता और अच्छे आचरण की नियमित सीख।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Respect, politeness, cleanliness, and good manners nurtured every day.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Respect, politeness, cleanliness, and good manners nurtured every day.</p><p class="school-card-detail">रोज़मर्रा की छोटी आदतों से जिम्मेदारी, सहयोग और आत्म-अनुशासन की सीख।</p><div class="school-card-tags"><span>Respect</span><span>Responsibility</span><span>Well-being</span></div>
         </div>
 
         <div class="edu-card bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
@@ -411,7 +401,7 @@
           <h3 class="text-xl font-extrabold text-schoolBlue-900">सुरक्षित चारदीवारी युक्त परिसर</h3>
           <p class="text-sm font-bold text-schoolGold-700 font-english mt-0.5 mb-3">Safe Walled Campus</p>
           <p class="text-sm sm:text-base text-slate-700">बच्चों की सुरक्षा और देखभाल के लिए सुरक्षित एवं अनुशासित परिसर।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Enclosed, supervised campus providing a safe environment for young children.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Enclosed, supervised campus providing a safe environment for young children.</p><p class="school-card-detail">पढ़ाई के साथ अनुशासित दिनचर्या और बच्चों की देखभाल पर ध्यान।</p><div class="school-card-tags"><span>Care</span><span>Discipline</span><span>Learning</span></div>
         </div>
 
         <div class="edu-card bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
@@ -419,7 +409,7 @@
           <h3 class="text-xl font-extrabold text-schoolBlue-900">पुस्तकालय और पढ़ने की आदत</h3>
           <p class="text-sm font-bold text-schoolGold-700 font-english mt-0.5 mb-3">Library and Reading Habit</p>
           <p class="text-sm sm:text-base text-slate-700">पुस्तकों के माध्यम से बच्चों में पढ़ने की रुचि और जिज्ञासा विकसित करना।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Encouraging early reading habits and curiosity through age-appropriate books.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Encouraging early reading habits and curiosity through age-appropriate books.</p><p class="school-card-detail">कहानियों और पठन अभ्यास से भाषा, शब्दावली और कल्पना को बढ़ावा।</p><div class="school-card-tags"><span>Stories</span><span>Vocabulary</span><span>Curiosity</span></div>
         </div>
 
         <div class="edu-card bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
@@ -427,7 +417,7 @@
           <h3 class="text-xl font-extrabold text-schoolBlue-900">किफायती गुणवत्तापूर्ण शिक्षा</h3>
           <p class="text-sm font-bold text-schoolGold-700 font-english mt-0.5 mb-3">Affordable Quality Education</p>
           <p class="text-sm sm:text-base text-slate-700">1993 से परिवारों के लिए सुलभ, विश्वसनीय और संस्कारयुक्त शिक्षा।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Accessible, reliable, and value-based primary education for families since 1993.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Accessible, reliable, and value-based primary education for families since 1993.</p><p class="school-card-detail">प्राथमिक कक्षाओं में मजबूत आधार और अभिभावकों के साथ संवाद को महत्व।</p><div class="school-card-tags"><span>Foundation</span><span>Values</span><span>Partnership</span></div>
         </div>
       </div>
     </div>
@@ -459,7 +449,7 @@
             </div>
           </div>
           <p class="text-sm sm:text-base text-slate-700">सामूहिक प्रार्थना, सुविचार, सामान्य ज्ञान और अनुशासन की शुरुआत।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Daily prayers, positive thoughts, GK, and morning discipline.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Daily prayers, positive thoughts, GK, and morning discipline.</p><p class="school-card-detail">दिन की शुरुआत में सकारात्मक विचार और मिलकर सीखने की आदत।</p><div class="school-card-tags"><span>Prayer</span><span>GK</span><span>Team spirit</span></div>
         </div>
 
         <div class="edu-card rounded-3xl p-6 bg-gradient-to-b from-amber-50/70 to-white border border-amber-200/80">
@@ -471,7 +461,7 @@
             </div>
           </div>
           <p class="text-sm sm:text-base text-slate-700">सुंदर लिखावट (सुलेख), पठन अभ्यास और नियमित कक्षा अभ्यास।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Handwriting drives, reading practice, and regular academic exercises.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Handwriting drives, reading practice, and regular academic exercises.</p><p class="school-card-detail">साफ लिखावट, पढ़कर समझना और नियमित अभ्यास से आत्मविश्वास।</p><div class="school-card-tags"><span>Reading</span><span>Writing</span><span>Practice</span></div>
         </div>
 
         <div class="edu-card rounded-3xl p-6 bg-gradient-to-b from-schoolBlue-50/70 to-white border border-schoolBlue-100">
@@ -483,7 +473,7 @@
             </div>
           </div>
           <p class="text-sm sm:text-base text-slate-700">चित्रकला, हस्तशिल्प, दीया सजावट तथा राष्ट्रीय व सांस्कृतिक पर्व।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Drawing, craft activities, diya decoration, and festival celebrations.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Drawing, craft activities, diya decoration, and festival celebrations.</p><p class="school-card-detail">रचनात्मक गतिविधियों के माध्यम से स्वयं को व्यक्त करने का अवसर।</p><div class="school-card-tags"><span>Art</span><span>Craft</span><span>Culture</span></div>
         </div>
 
         <div class="edu-card rounded-3xl p-6 bg-gradient-to-b from-amber-50/70 to-white border border-amber-200/80">
@@ -495,7 +485,7 @@
             </div>
           </div>
           <p class="text-sm sm:text-base text-slate-700">विद्यार्थियों के प्रयासों और सहभागिता को प्रोत्साहन व सम्मान।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Encouraging students for participation, regularity, and effort.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Encouraging students for participation, regularity, and effort.</p><p class="school-card-detail">छोटी उपलब्धियों और कोशिशों की सराहना से आगे सीखने की प्रेरणा।</p><div class="school-card-tags"><span>Effort</span><span>Participation</span><span>Encouragement</span></div>
         </div>
 
         <div class="edu-card rounded-3xl p-6 bg-gradient-to-b from-schoolBlue-50/70 to-white border border-schoolBlue-100">
@@ -507,7 +497,7 @@
             </div>
           </div>
           <p class="text-sm sm:text-base text-slate-700">स्वस्थ शरीर और सक्रियता के लिए योग, पी.टी. और खेल गतिविधियां।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Yoga, PT drills, and playful games for healthy physical growth.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Yoga, PT drills, and playful games for healthy physical growth.</p><p class="school-card-detail">शारीरिक गतिविधियों से सक्रियता, संतुलन और सहयोग को बढ़ावा।</p><div class="school-card-tags"><span>Yoga</span><span>Movement</span><span>Teamwork</span></div>
         </div>
 
         <div class="edu-card rounded-3xl p-6 bg-gradient-to-b from-amber-50/70 to-white border border-amber-200/80">
@@ -519,7 +509,7 @@
             </div>
           </div>
           <p class="text-sm sm:text-base text-slate-700">बच्चे की प्रगति पर अभिभावकों के साथ नियमित व सहज चर्चा।</p>
-          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Regular meetings with parents to discuss each child's progress.</p>
+          <p class="text-xs sm:text-sm text-slate-500 font-english mt-1.5">Regular meetings with parents to discuss each child's progress.</p><p class="school-card-detail">बच्चे की सीख, आदतों और आगे के अभ्यास पर घर-विद्यालय का साझा संवाद।</p><div class="school-card-tags"><span>Discussion</span><span>Progress</span><span>Partnership</span></div>
         </div>
       </div>
     </div>
@@ -693,7 +683,7 @@
   </section>
 
   <!-- ==================== 7. GALLERY (ALL 16 PHOTOS) ==================== -->
-  <section id="gallery" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200"><div class="max-w-6xl mx-auto px-4"><div class="text-center max-w-2xl mx-auto mb-8"><span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold border border-amber-200 mb-2">विद्यालय झलकियां • Event Gallery</span><h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-schoolBlue-900">कार्यक्रमों की झलकियां</h2><p class="text-base font-bold text-schoolGold-700 mt-1">27 distinct photos · 4 videos · 8 event collections</p><p class="text-sm text-slate-600 mt-2">कार्यक्रम चुनें या तस्वीर पर टैप करके बड़ा देखें। / Choose an event or tap a photo to enlarge.</p></div><div class="flex flex-wrap items-center justify-center gap-2 mb-10"><button type="button" data-filter="all" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-schoolBlue-900 text-white transition">सभी (27) • All</button><button type="button" data-filter="new" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">नई तस्वीरें (12) • New photos</button><button type="button" data-filter="jail" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">मंडल कारागार, गोंडा भ्रमण</button><button type="button" data-filter="plantation" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">पौधारोपण एवं पर्यावरण</button><button type="button" data-filter="cleanliness" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">स्वच्छता एवं चित्रकला</button><button type="button" data-filter="honours" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">प्रमाणपत्र एवं सम्मान</button><button type="button" data-filter="awareness" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">जागरूकता एवं समूह गतिविधि</button><button type="button" data-filter="festival" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">पर्व, शिल्प एवं सांस्कृतिक कार्यक्रम</button><button type="button" data-filter="national" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">राष्ट्रीय पर्व एवं परेड</button><button type="button" data-filter="campus" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">विद्यालय जीवन एवं गतिविधियाँ</button></div><div class="gallery-event mb-10" data-event="jail"><div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 pb-3 mb-4"><div><h3 class="text-xl sm:text-2xl font-extrabold text-schoolBlue-900">मंडल कारागार, गोंडा भ्रमण</h3><p class="text-sm text-schoolGold-700 font-bold font-english">Gonda Jail Visit · 17 December 2026</p></div><span class="text-sm text-slate-500">2 photos</span></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"><div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="jail" data-title-hi="कारागार प्रवेश द्वार पर विद्यालय दल" data-title-en="School group at the entrance" data-desc="कारागार प्रवेश द्वार पर विद्यालय दल / School group at the entrance"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/jail-visit-gate.webp" alt="School group at the entrance" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">कारागार प्रवेश द्वार पर विद्यालय दल</h4><p class="text-xs font-bold text-schoolGold-700 font-english">School group at the entrance</p></div></div>
+  <section id="gallery" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200"><div class="max-w-6xl mx-auto px-4"><div class="text-center max-w-2xl mx-auto mb-8"><span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold border border-amber-200 mb-2">विद्यालय झलकियां • Event Gallery</span><h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-schoolBlue-900">कार्यक्रमों की झलकियां</h2></div><div class="flex flex-wrap items-center justify-center gap-2 mb-10"><button type="button" data-filter="all" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-schoolBlue-900 text-white transition">सभी (27) • All</button><button type="button" data-filter="new" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">नई तस्वीरें (12) • New photos</button><button type="button" data-filter="jail" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">मंडल कारागार, गोंडा भ्रमण</button><button type="button" data-filter="plantation" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">पौधारोपण एवं पर्यावरण</button><button type="button" data-filter="cleanliness" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">स्वच्छता एवं चित्रकला</button><button type="button" data-filter="honours" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">प्रमाणपत्र एवं सम्मान</button><button type="button" data-filter="awareness" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">जागरूकता एवं समूह गतिविधि</button><button type="button" data-filter="festival" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">पर्व, शिल्प एवं सांस्कृतिक कार्यक्रम</button><button type="button" data-filter="national" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">राष्ट्रीय पर्व एवं परेड</button><button type="button" data-filter="campus" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-schoolBlue-900 border border-slate-200 transition">विद्यालय जीवन एवं गतिविधियाँ</button></div><div class="gallery-event mb-10" data-event="jail"><div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 pb-3 mb-4"><div><h3 class="text-xl sm:text-2xl font-extrabold text-schoolBlue-900">मंडल कारागार, गोंडा भ्रमण</h3><p class="text-sm text-schoolGold-700 font-bold font-english">Gonda Jail Visit · 17 December 2026</p></div><span class="text-sm text-slate-500">2 photos</span></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"><div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="jail" data-title-hi="कारागार प्रवेश द्वार पर विद्यालय दल" data-title-en="School group at the entrance" data-desc="कारागार प्रवेश द्वार पर विद्यालय दल / School group at the entrance"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/jail-visit-gate.webp" alt="School group at the entrance" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">कारागार प्रवेश द्वार पर विद्यालय दल</h4><p class="text-xs font-bold text-schoolGold-700 font-english">School group at the entrance</p></div></div>
 <div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="jail" data-title-hi="भ्रमण के दौरान समूह चित्र" data-title-en="Group photograph during the visit" data-desc="भ्रमण के दौरान समूह चित्र / Group photograph during the visit"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/jail-visit-group.webp" alt="Group photograph during the visit" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">भ्रमण के दौरान समूह चित्र</h4><p class="text-xs font-bold text-schoolGold-700 font-english">Group photograph during the visit</p></div></div></div></div>
 <div class="gallery-event mb-10" data-event="plantation"><div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 pb-3 mb-4"><div><h3 class="text-xl sm:text-2xl font-extrabold text-schoolBlue-900">पौधारोपण एवं पर्यावरण</h3><p class="text-sm text-schoolGold-700 font-bold font-english">Tree Plantation &amp; Environment</p></div><span class="text-sm text-slate-500">2 photos</span></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"><div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="plantation" data-title-hi="पौधारोपण में विद्यार्थियों की भागीदारी" data-title-en="Students planting together" data-desc="पौधारोपण में विद्यार्थियों की भागीदारी / Students planting together"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/plantation-01.webp" alt="Students planting together" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">पौधारोपण में विद्यार्थियों की भागीदारी</h4><p class="text-xs font-bold text-schoolGold-700 font-english">Students planting together</p></div></div>
 <div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="plantation" data-title-hi="समूह पौधारोपण गतिविधि" data-title-en="Group plantation activity" data-desc="समूह पौधारोपण गतिविधि / Group plantation activity"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/plantation-02.webp" alt="Group plantation activity" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">समूह पौधारोपण गतिविधि</h4><p class="text-xs font-bold text-schoolGold-700 font-english">Group plantation activity</p></div></div></div></div>
@@ -718,21 +708,18 @@
 <div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-category="campus" data-title-hi="कक्षा में अनुशासित विद्यार्थी" data-title-en="Attentive Students in Class" data-desc="शिक्षकों के मार्गदर्शन में सीखते हुए विद्यार्थी। / Young learners attentive in class."><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./DPS1.jpg" alt="Attentive Students in Class" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">कक्षा में अनुशासित विद्यार्थी</h4><p class="text-xs font-bold text-schoolGold-700 font-english">Attentive Students in Class</p></div></div>
 <div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-category="campus" data-title-hi="बाल उत्सव एवं सामूहिक पल" data-title-en="Children Celebration" data-desc="विद्यालय गणवेश में एकत्रित उत्साही विद्यार्थी। / Cheerful students in uniform together."><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./DPS Childrens Celebration.jpg" alt="Children Celebration" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">बाल उत्सव एवं सामूहिक पल</h4><p class="text-xs font-bold text-schoolGold-700 font-english">Children Celebration</p></div></div>
 <div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-category="campus" data-title-hi="विद्यालय में सामूहिक पल" data-title-en="School gathering" data-desc="विद्यालय में सामूहिक पल / School gathering"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./School Reunion.jpg" alt="School gathering" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">विद्यालय में सामूहिक पल</h4><p class="text-xs font-bold text-schoolGold-700 font-english">School gathering</p></div></div>
-<div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="campus" data-title-hi="विद्यालय के कोऑर्डिनेटर" data-title-en="School Coordinator" data-desc="विद्यालय के कोऑर्डिनेटर / School Coordinator"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/student-speaking.webp" alt="School Coordinator" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">विद्यालय के कोऑर्डिनेटर</h4><p class="text-xs font-bold text-schoolGold-700 font-english">School Coordinator</p></div></div>
-<div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="campus" data-title-hi="विद्यालय के कोऑर्डिनेटर" data-title-en="School Coordinator" data-desc="विद्यालय के कोऑर्डिनेटर / School Coordinator"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/school-portrait.webp" alt="School Coordinator" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">विद्यालय के कोऑर्डिनेटर</h4><p class="text-xs font-bold text-schoolGold-700 font-english">School Coordinator</p></div></div></div><div class="event-videos mt-5"><h4 class="text-base font-extrabold text-schoolBlue-900 mb-3">वीडियो झलकियां • Event Videos</h4><div class="video-grid"><article class="event-video-card"><video controls playsinline preload="none" poster="./gallery/school-activity-poster.jpg" aria-label="School Activity"><source src="./gallery/school-activity.mp4" type="video/mp4">Your browser does not support video playback.</video><div class="video-caption"><h5>विद्यालय की गतिविधियाँ</h5><p>School Activity · 1:44</p></div></article></div></div></div></div></section>
+</div><div class="coordinator-pair mt-5"><h4 class="font-extrabold text-schoolBlue-900 mb-3">विद्यालय के कोऑर्डिनेटर • School Coordinators</h4><div class="coordinator-grid"><div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="campus" data-title-hi="ए. पी. सिन्हा • विद्यालय के कोऑर्डिनेटर" data-title-en="A.P. Sinha • School Coordinator" data-desc="ए. पी. सिन्हा • विद्यालय के कोऑर्डिनेटर / A.P. Sinha • School Coordinator"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/student-speaking.webp" alt="A.P. Sinha • School Coordinator" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">ए. पी. सिन्हा • विद्यालय के कोऑर्डिनेटर</h4><p class="text-xs font-bold text-schoolGold-700 font-english">A.P. Sinha • School Coordinator</p></div></div>
+<div role="button" tabindex="0" class="gallery-item edu-card cursor-pointer bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm" data-new-photo="true" data-category="campus" data-title-hi="ए. पी. सिन्हा • विद्यालय के कोऑर्डिनेटर" data-title-en="A.P. Sinha • School Coordinator" data-desc="ए. पी. सिन्हा • विद्यालय के कोऑर्डिनेटर / A.P. Sinha • School Coordinator"><div class="bg-slate-100 h-52 overflow-hidden flex items-center justify-center"><img src="./gallery/school-portrait.webp" alt="A.P. Sinha • School Coordinator" loading="lazy" decoding="async" class="w-full h-full object-cover object-center"></div><div class="p-4"><h4 class="font-extrabold text-schoolBlue-900 text-base">ए. पी. सिन्हा • विद्यालय के कोऑर्डिनेटर</h4><p class="text-xs font-bold text-schoolGold-700 font-english">A.P. Sinha • School Coordinator</p></div></div></div></div><div class="event-videos mt-5"><h4 class="text-base font-extrabold text-schoolBlue-900 mb-3">वीडियो झलकियां • Event Videos</h4><div class="video-grid"><article class="event-video-card"><video controls playsinline preload="none" poster="./gallery/school-activity-poster.jpg" aria-label="School Activity"><source src="./gallery/school-activity.mp4" type="video/mp4">Your browser does not support video playback.</video><div class="video-caption"><h5>विद्यालय की गतिविधियाँ</h5><p>School Activity · 1:44</p></div></article></div></div></div></div></section>
 
   <!-- ==================== 8. CONTACT ==================== -->
   <section id="contact" class="py-14 sm:py-20 bg-white">
     <div class="max-w-6xl mx-auto px-4">
       <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-schoolBlue-50 text-schoolBlue-800 text-xs sm:text-sm font-bold border border-schoolBlue-100 mb-2">
-          संपर्क विवरण • Contact Us
-        </span>
         <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-schoolBlue-900">
           हमसे संपर्क करें
         </h2>
         <p class="text-base sm:text-lg font-bold text-schoolGold-700 font-english mt-1">
-          Visit or Reach D.P. Memorial Public School
+          Contact Us
         </p>
         <div class="w-20 h-1.5 bg-schoolGold-500 rounded-full mx-auto mt-3"></div>
       </div>
@@ -751,7 +738,7 @@
           </div>
 
           <div class="p-5 rounded-3xl bg-slate-50 border border-slate-200">
-            <h3 class="text-base font-extrabold text-schoolBlue-900">फोन / व्हाट्सएप • Phone / WhatsApp</h3>
+            <h3 id="school-office-phone" class="text-base font-extrabold text-schoolBlue-900">फोन / व्हाट्सएप • Phone / WhatsApp</h3>
             <div class="mt-2 flex flex-wrap gap-3">
               <a href="tel:+918922045029" class="px-4 py-2.5 rounded-xl bg-schoolBlue-900 text-white font-bold text-sm font-english">
                 Call: +91 89220 45029
@@ -849,15 +836,13 @@
         </div>
 
         <div class="space-y-2 text-sm text-blue-100">
-          <h4 class="text-base font-extrabold text-schoolGold-400">संपर्क • Contact</h4>
-          <p>142, राजेन्द्र नगर, वार्ड नं. 25, गोंडा, उत्तर प्रदेश – 271003</p>
-          <p class="font-english">+91 89220 45029 • dpmemorialschool@gmail.com</p>
-          <p>सोम–शनि, 8:30 AM – 2:30 PM (रविवार बंद)</p>
+          <h4 class="text-base font-extrabold text-schoolGold-400">विद्यालय कार्यालय • School Office</h4>
+          <a id="footer-office-link" href="#contact" class="inline-flex items-center gap-2 text-blue-100 underline">पता, फोन और समय देखें • Office details <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
       <div id="developer-credit" class="mt-7 rounded-2xl bg-white text-schoolBlue-900 p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-        <div class="flex items-start gap-3"><img src="./agyan360-developer-logo.svg" alt="Agyan360 logo" width="42" height="42" class="shrink-0"><div><p class="font-extrabold font-english">Website developed by अGyan360</p><p class="text-sm text-slate-600 mt-1">अपनी वेबसाइट या AI-powered business solutions बनवाने के लिए संपर्क करें।<br><span class="font-english">Need a website or AI-powered solution for your business?</span></p></div></div>
+        <div class="flex items-start gap-3"><img src="./agyan360-developer-logo.svg" alt="Agyan360 logo" width="42" height="42" class="shrink-0"><div><p class="font-extrabold font-english">Website developed by अGyan360</p><p class="text-sm text-slate-600 mt-1">अपनी वेबसाइट या AI-powered business solutions बनवाएँ।<br><span class="font-english">Need a website or AI-powered solution for your business?</span></p></div></div>
         <a href="https://deep4labs.github.io/agyan360.com/contact.html#enquiry" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-3 rounded-xl bg-schoolBlue-900 text-white font-extrabold text-sm hover:bg-schoolBlue-800 transition">Get a Free Consultation <span aria-hidden="true">↗</span></a>
       </div>
       <div class="pt-6 text-center text-xs sm:text-sm text-blue-200">
@@ -867,7 +852,7 @@
   </footer>
 
   <!-- ==================== STICKY MOBILE CALL / WHATSAPP BAR ==================== -->
-  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2 shadow-[0_-4px_16px_rgba(0,0,0,0.08)]">
+  <div id="mobile-contact-bar" class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2 shadow-[0_-4px_16px_rgba(0,0,0,0.08)]">
     <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
       <a href="tel:+918922045029"
         class="flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-schoolBlue-900 text-white font-extrabold text-sm active:scale-95 transition">
@@ -930,6 +915,14 @@
         link.addEventListener('click', () => toggleMobileMenu(true));
       });
 
+      const mobileBar = document.getElementById('mobile-contact-bar');
+      const phoneCard = document.getElementById('school-office-phone')?.parentElement;
+      if (mobileBar && phoneCard && 'IntersectionObserver' in window) {
+        new IntersectionObserver(entries => {
+          mobileBar.classList.toggle('contact-in-view', entries[0].isIntersecting);
+        }, {threshold:0.25}).observe(phoneCard);
+      }
+
       const filterBtns = document.querySelectorAll('.gallery-filter-btn');
       const galleryItems = document.querySelectorAll('.gallery-item');
 
@@ -945,6 +938,7 @@
           btn.classList.add('bg-schoolBlue-900', 'text-white');
           filterBtns.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
           document.querySelectorAll('.event-videos').forEach(v=>v.classList.toggle('hidden',filter==='new'));
+          document.querySelectorAll('.coordinator-pair').forEach(v=>v.classList.toggle('hidden',!['all','new','campus'].includes(filter)));
           document.querySelectorAll('.event-videos video').forEach(v=>v.pause());
 
           document.querySelectorAll('.gallery-event').forEach(group => {group.classList.toggle('hidden', filter==='new' ? !group.querySelector('[data-new-photo="true"]') : filter !== 'all' && group.dataset.event !== filter);});

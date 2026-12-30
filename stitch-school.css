@@ -65,3 +65,56 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible{outline:3px s
 #gallery .video-caption{padding:12px 14px}#gallery .video-caption h5{font-weight:750;color:var(--dps-navy)}#gallery .video-caption p{font-size:.8rem;color:var(--dps-gold-dark)}
 #gallery .event-videos.hidden{display:none!important}
 @media(max-width:639px){#gallery .video-grid{grid-template-columns:1fr}#gallery .event-video-card video{height:220px}}
+
+/* Owner screenshot review: full school name, concise contact details, mixed gallery media. */
+header .school-brand{flex:1 1 auto}
+header .school-brand-hi,header .school-brand-en{white-space:normal;overflow:visible;text-overflow:clip}
+@media(max-width:1023px){header .school-brand{gap:10px}#mobileMenuBtn{flex:0 0 44px;min-width:44px;min-height:44px;padding:9px;justify-content:center}header .school-brand-hi{font-size:clamp(12px,3.7vw,16px);line-height:1.3}header .school-brand-en{font-size:clamp(10px,3.05vw,13px);line-height:1.25}header .school-brand>div:first-child{width:42px;height:42px}}
+@media(max-width:767px){#mobile-contact-bar.contact-in-view{display:none}#home a[href^="tel:"],#home a[href^="https://wa.me"]{display:none}#home .school-brand{max-width:100%}}
+#gallery .gallery-event[data-event="jail"]>.grid{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start}
+#gallery .gallery-event[data-event="jail"] .gallery-item>div:first-child{width:100%;height:clamp(240px,30vw,340px);aspect-ratio:auto;max-width:none;margin:0}
+#gallery .gallery-event[data-event="jail"] .gallery-item img{object-fit:contain;object-position:center;background:#f5f3ee}
+#gallery .gallery-event[data-event="jail"] .gallery-item>div:last-child{flex:none}
+#gallery .coordinator-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:stretch}
+#gallery .coordinator-pair{border-top:1px solid #e4e2dd;padding-top:15px}
+#gallery .coordinator-grid .gallery-item>div:first-child{height:clamp(240px,30vw,340px);background:#f5f3ee}
+#gallery .coordinator-grid img{object-fit:contain;object-position:center}
+#gallery .gallery-item:has(img[src="./DPS Awards.JPG"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/festival-01.webp"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/festival-02.webp"])>div:first-child,#gallery .gallery-item:has(img[src="./DPS Festival Celebration.JPG"])>div:first-child{height:250px;background:#f5f3ee}
+#gallery .gallery-item img[src="./DPS Awards.JPG"],#gallery .gallery-item img[src="./gallery/festival-01.webp"],#gallery .gallery-item img[src="./gallery/festival-02.webp"],#gallery .gallery-item img[src="./DPS Festival Celebration.JPG"]{object-fit:contain;object-position:center}
+@media(max-width:639px){
+ #gallery .gallery-event[data-event="jail"]>.grid{grid-template-columns:1fr;gap:12px}
+ #gallery .gallery-event[data-event="jail"] .gallery-item:has(img[src="./gallery/jail-visit-gate.webp"])>div:first-child{height:320px;max-height:72vw}
+ #gallery .gallery-event[data-event="jail"] .gallery-item:has(img[src="./gallery/jail-visit-group.webp"])>div:first-child{height:auto;aspect-ratio:16/9}
+ #gallery .coordinator-grid .gallery-item>div:first-child{height:clamp(180px,53vw,250px)}
+ #gallery .gallery-item:has(img[src="./DPS Awards.JPG"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/festival-01.webp"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/festival-02.webp"])>div:first-child,#gallery .gallery-item:has(img[src="./DPS Festival Celebration.JPG"])>div:first-child{height:clamp(170px,45vw,230px)}
+}
+@media(max-width:340px){#gallery .coordinator-grid{grid-template-columns:1fr}}
+
+/* Owner second screenshot review: compact hero and information-rich school cards. */
+#home>.max-w-6xl{padding-top:32px;padding-bottom:32px}
+#home>.max-w-6xl>.grid{gap:26px;align-items:center}
+#home .lg\:col-span-7{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+#home .lg\:col-span-7>*{margin-top:0!important}
+#admissions-open{background:#087f5b!important;color:#fff!important;border:1px solid #067451!important;border-radius:9999px!important;box-shadow:none!important}
+#admissions-open span{color:white!important}
+#admissions-open:hover{background:#056b4d!important}
+#home h1{margin:0}
+#home .lg\:col-span-5>div{padding:20px;border:1px solid #dedbd3!important;border-radius:12px!important}
+#about,#speciality,#activities,#contact{padding-block:48px}
+#about>.max-w-5xl>div:first-child,#speciality>.max-w-6xl>div:first-child,#activities>.max-w-6xl>div:first-child,#contact>.max-w-6xl>div:first-child{margin-bottom:24px}
+#about .value-detail{margin:7px 0 0;font-size:.78rem;line-height:1.45;color:#475569}
+#about .grid>div{padding:12px 9px}
+#speciality .edu-card,#activities .edu-card{padding:20px;border-top:3px solid #C8962E!important;background:#fff!important}
+#speciality .edu-card h3,#activities .edu-card h3{line-height:1.3}
+.school-card-detail{border-top:1px solid #e4e2dd;margin-top:14px;padding-top:12px;color:#34465a;font-size:.88rem;line-height:1.6}
+.school-card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.school-card-tags span{font-size:.68rem;padding:4px 8px;border-radius:999px;background:#f5f3ee;color:#5b4a2d;font-weight:650}
+#gallery .coordinator-grid .gallery-item h4{line-height:1.4}
+@media(max-width:639px){#home>.max-w-6xl{padding-top:24px;padding-bottom:26px}#home>.max-w-6xl>.grid{gap:18px}#home .lg\:col-span-7{align-items:center;gap:12px}#home .lg\:col-span-7 h1{font-size:clamp(25px,7vw,31px)!important}#home .lg\:col-span-7 .text-xl{font-size:1.15rem}#home .lg\:col-span-5>div{padding:16px}#about,#speciality,#activities,#contact{padding-block:28px}#about>.max-w-5xl>div:first-child,#speciality>.max-w-6xl>div:first-child,#activities>.max-w-6xl>div:first-child,#contact>.max-w-6xl>div:first-child{margin-bottom:18px}#about>div>div:nth-child(2){padding:16px}#speciality .edu-card,#activities .edu-card{padding:16px}#speciality .grid,#activities .grid{gap:12px}#speciality .edu-card>div:first-child{width:44px;height:44px;margin-bottom:10px}}
+
+#home .school-concept .concept-image-wrap{position:relative;background:#f5f3ee}
+#home .school-concept img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+#home .concept-badge{position:absolute;left:10px;top:10px;padding:5px 9px;background:#fff;color:#00183c;font-size:.7rem;font-weight:750;border-radius:5px;box-shadow:0 2px 10px #0002}
+#home .school-concept figcaption{font-size:.75rem;line-height:1.45;background:#fff}
+@media(min-width:1024px){#home .lg\:col-span-5{display:contents}#home .school-concept{grid-column:span 5;margin:0}#home #school-overview-card{grid-column:1/-1;padding:20px!important}#home #school-overview-card ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}#home #school-overview-card ul li{display:flex;flex-direction:column;gap:7px;border:none;padding:5px 12px 5px 0;border-right:1px solid #e4e2dd;margin:0}#home #school-overview-card ul li:last-child{border-right:0}#home #school-overview-card li span{text-align:left!important}#home #school-overview-card>a{width:max-content;max-width:100%}}
+@media(max-width:639px){#home .school-concept{margin:0 0 14px}#home .concept-badge{font-size:.63rem;top:7px;left:7px}}
