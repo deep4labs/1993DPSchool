@@ -42,3 +42,7 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible{outline:3px s
 #gallery .gallery-item:has(img[src="./DPS Proctor.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./DPS Manager.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/jail-visit-gate.webp"])>div:first-child{height:auto;aspect-ratio:9/16;width:min(100%,210px);margin-inline:auto;background:#f5f3ee}
 #gallery .gallery-item img[src="./DPS Proctor.jpg"],#gallery .gallery-item img[src="./DPS Manager.jpg"],#gallery .gallery-item img[src="./gallery/jail-visit-gate.webp"]{object-fit:contain;object-position:center;display:block}
 @media(max-width:639px){#gallery .gallery-item:has(img[src="./DPS Proctor.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./DPS Manager.jpg"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/jail-visit-gate.webp"])>div:first-child{width:100%;max-width:150px}}
+
+#gallery .gallery-item img[src="./Independence day.jpg"]{object-fit:cover;object-position:52% 48%;transform:scale(1.08);transform-origin:52% 48%}
+#gallery [data-filter="new"]{border-color:var(--dps-gold);font-weight:800}
+#gallery [data-filter="new"][aria-pressed="true"]{background:var(--dps-navy)!important;color:white!important}
