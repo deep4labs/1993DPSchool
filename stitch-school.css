@@ -49,3 +49,10 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible{outline:3px s
 
 #gallery .gallery-event[data-event="plantation"] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:340px){#gallery .gallery-event[data-event="plantation"] .grid{grid-template-columns:1fr}}
+
+#gallery .gallery-event[data-event="honours"] .grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+#gallery .gallery-item{display:flex;flex-direction:column}
+#gallery .gallery-item.hidden{display:none!important}
+#gallery .gallery-item>div:last-child{flex:1;display:flex;flex-direction:column;justify-content:flex-start;gap:3px}
+#gallery .gallery-event[data-event="honours"] h4{min-height:2.6em;line-height:1.3}
+@media(max-width:340px){#gallery .gallery-event[data-event="honours"] .grid{grid-template-columns:1fr}}
