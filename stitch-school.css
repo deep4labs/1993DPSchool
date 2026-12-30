@@ -89,3 +89,25 @@ header .school-brand-hi,header .school-brand-en{white-space:normal;overflow:visi
  #gallery .gallery-item:has(img[src="./DPS Awards.JPG"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/festival-01.webp"])>div:first-child,#gallery .gallery-item:has(img[src="./gallery/festival-02.webp"])>div:first-child,#gallery .gallery-item:has(img[src="./DPS Festival Celebration.JPG"])>div:first-child{height:clamp(170px,45vw,230px)}
 }
 @media(max-width:340px){#gallery .coordinator-grid{grid-template-columns:1fr}}
+
+/* Owner second screenshot review: compact hero and information-rich school cards. */
+#home>.max-w-6xl{padding-top:32px;padding-bottom:32px}
+#home>.max-w-6xl>.grid{gap:26px;align-items:center}
+#home .lg\:col-span-7{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+#home .lg\:col-span-7>*{margin-top:0!important}
+#admissions-open{background:#087f5b!important;color:#fff!important;border:1px solid #067451!important;border-radius:9999px!important;box-shadow:none!important}
+#admissions-open span{color:white!important}
+#admissions-open:hover{background:#056b4d!important}
+#home h1{margin:0}
+#home .lg\:col-span-5>div{padding:20px;border:1px solid #dedbd3!important;border-radius:12px!important}
+#about,#speciality,#activities,#contact{padding-block:48px}
+#about>.max-w-5xl>div:first-child,#speciality>.max-w-6xl>div:first-child,#activities>.max-w-6xl>div:first-child,#contact>.max-w-6xl>div:first-child{margin-bottom:24px}
+#about .value-detail{margin:7px 0 0;font-size:.78rem;line-height:1.45;color:#475569}
+#about .grid>div{padding:12px 9px}
+#speciality .edu-card,#activities .edu-card{padding:20px;border-top:3px solid #C8962E!important;background:#fff!important}
+#speciality .edu-card h3,#activities .edu-card h3{line-height:1.3}
+.school-card-detail{border-top:1px solid #e4e2dd;margin-top:14px;padding-top:12px;color:#34465a;font-size:.88rem;line-height:1.6}
+.school-card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.school-card-tags span{font-size:.68rem;padding:4px 8px;border-radius:999px;background:#f5f3ee;color:#5b4a2d;font-weight:650}
+#gallery .coordinator-grid .gallery-item h4{line-height:1.4}
+@media(max-width:639px){#home>.max-w-6xl{padding-top:24px;padding-bottom:26px}#home>.max-w-6xl>.grid{gap:18px}#home .lg\:col-span-7{align-items:center;gap:12px}#home .lg\:col-span-7 h1{font-size:clamp(25px,7vw,31px)!important}#home .lg\:col-span-7 .text-xl{font-size:1.15rem}#home .lg\:col-span-5>div{padding:16px}#about,#speciality,#activities,#contact{padding-block:28px}#about>.max-w-5xl>div:first-child,#speciality>.max-w-6xl>div:first-child,#activities>.max-w-6xl>div:first-child,#contact>.max-w-6xl>div:first-child{margin-bottom:18px}#about>div>div:nth-child(2){padding:16px}#speciality .edu-card,#activities .edu-card{padding:16px}#speciality .grid,#activities .grid{gap:12px}#speciality .edu-card>div:first-child{width:44px;height:44px;margin-bottom:10px}}
