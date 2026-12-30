@@ -1,0 +1,2 @@
+Event gallery staging, 30 December 2026.
+20 uploaded JPEGs reviewed against 17 existing image assets. 13 distinct new images selected; seven similar views skipped (358770, 358155, 358152, 358781, 358784, 358783, 358780). 29 displayed photos in eight groups; the original logo remains in header, school reunion restored to gallery. Original image assets retained. Images encoded WebP without EXIF. No videos supplied. Next: Stitch design integration and Vercel preview QA, preserving main and existing URL.
